@@ -3,8 +3,25 @@
 Gerado e mantido pela skill `preparar-material`.
 Fase do bimestre: **02/10/2026 a 09/12/2026** · Turmas 2A e 2B · EE. Júlia Gonçalves Passarinho
 
-> Planejamento canônico: `repositorio-aulas/divisao-aulas-4-bimestre.txt`
-> Aulas no painel: `uc1-b4`, `uc2-b4`, `uc3-b4`, `dev-local-b4` em `repositorio-aulas/data.js`
+> Planejamento canônico: `divisao-aulas-4-bimestre.txt`
+> Aulas no painel: `uc1-b4`, `uc2-b4`, `uc3-b4`, `dev-local-b4` em `data.js`
+
+---
+
+## ⚠️ BIMESTRE ENCERRADO — rotina executada em 13/12/2026 sem gerar material
+
+A rotina semanal disparou em **13/12/2026**, mas o 4º bimestre terminou em **09/12/2026** — a data
+de hoje está **fora** da fase 02/10–09/12/2026. Por regra da skill (`SKILL.md`, seção "Fluxo quando a
+rotina semanal dispara"), nenhum material foi gerado nesta execução.
+
+**Achado importante para o Jorge revisar:** segundo esta tabela, apenas a **Semana 1** (aulas 01 e 02
+de cada disciplina) teve material gerado pela rotina. As **Semanas 2 a 5** — que cobrem as aulas 03 a
+09/10 de cada UC, incluindo **as 3 provas mensais, as 3 provas bimestrais e a culminância** — seguem
+marcadas como "⏳ PENDENTE" abaixo, sem nenhum arquivo correspondente em `apc/b4/`. O `ROTINA.md`
+registra que a rotina ficou bloqueada por falta de conexão do GitHub por um tempo; não dá para saber
+por este repositório se esse material foi preparado por fora (manualmente) ou se as aulas aconteceram
+sem o apoio gerado automaticamente. Vale conferir com o Jorge antes de simplesmente arquivar o
+bimestre como concluído.
 
 ---
 
