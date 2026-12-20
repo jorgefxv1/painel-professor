@@ -3,8 +3,25 @@
 Gerado e mantido pela skill `preparar-material`.
 Fase do bimestre: **02/10/2026 a 09/12/2026** · Turmas 2A e 2B · EE. Júlia Gonçalves Passarinho
 
-> Planejamento canônico: `repositorio-aulas/divisao-aulas-4-bimestre.txt`
-> Aulas no painel: `uc1-b4`, `uc2-b4`, `uc3-b4`, `dev-local-b4` em `repositorio-aulas/data.js`
+> Planejamento canônico: `divisao-aulas-4-bimestre.txt`
+> Aulas no painel: `uc1-b4`, `uc2-b4`, `uc3-b4`, `dev-local-b4` em `data.js`
+
+---
+
+## ⛔ Bimestre encerrado — rotina executada sem gerar material (20/12/2026)
+
+A rotina semanal disparou em **20/12/2026**, mais de uma semana depois do fim do 4º bimestre
+(**09/12/2026**). Conforme a regra da skill ("se a data estiver fora de 02/10–09/12/2026, não gere
+material"), esta execução **não gerou nenhum arquivo novo** — só atualizou este status.
+
+As Semanas 2 a 5 (ver tabela "PENDENTE" abaixo) continuam sem material e **não serão geradas
+automaticamente**, porque o bimestre já fechou. Se o Jorge ainda precisar desse material (para
+aplicar atrasado, recuperação ou referência do próximo ano), peça explicitamente; a geração
+automática por data não vale mais para este bimestre.
+
+**Sugestão:** desativar ou apagar a rotina `Preparador de Material — 4º Bimestre (JGP)` para ela
+parar de disparar sem necessidade, ou ajustá-la para o próximo bimestre quando as datas forem
+atualizadas.
 
 ---
 
