@@ -3,6 +3,15 @@
 Gerado e mantido pela skill `preparar-material`.
 Fase do bimestre: **02/10/2026 a 09/12/2026** · Turmas 2A e 2B · EE. Júlia Gonçalves Passarinho
 
+> ⚠️ **Rotina semanal disparou em 27/12/2026 — fora da fase do bimestre.** O 4º bimestre terminou em
+> 09/12/2026 (18 dias antes desta execução). Conforme a regra da skill, nenhum material novo foi gerado
+> nesta execução. As semanas pendentes listadas abaixo (2 a 5) e as semanas seguintes do planejamento
+> (6 em diante, até a aula 35) continuam pendentes e precisam da atenção do Jorge: ou ele gera o material
+> retroativamente pedindo diretamente, ou decide que essas aulas já não precisam mais do material impresso
+> porque o bimestre já foi lecionado sem ele. Recomenda-se desligar ou ajustar esta rotina semanal, já que
+> ela vai continuar disparando toda semana sem nunca mais gerar nada enquanto o calendário não for
+> atualizado para o próximo bimestre.
+
 > Planejamento canônico: `repositorio-aulas/divisao-aulas-4-bimestre.txt`
 > Aulas no painel: `uc1-b4`, `uc2-b4`, `uc3-b4`, `dev-local-b4` em `repositorio-aulas/data.js`
 
